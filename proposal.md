@@ -14,3 +14,7 @@ Your proposal may continue to work with any of the existing datasets we have alr
 
 Please create your proposal in a markdown file called `proposal.md` in the root directory of the final project repo.  
 
+potential options:
+https://landmarkmap.org/map (Includes maps of community and indigenous lands acknowledged and not acknowledged by governments; this could potentially be used to develop direct or proxy indicators of the degree to which indigenous rights or governance has changed.)
+
+https://planetarycomputer.microsoft.com/dataset/hrea (aims to provide open access to new indicators of electricity access and reliability across the world)
