@@ -5,8 +5,8 @@
 
 ## Team Members
 
-🦸 Keshwanth P.
-🦹 Viti E.
+🦸 Keshwanth Puligulla
+🦹 Viti Eachambadi
 
 ## Description
 
