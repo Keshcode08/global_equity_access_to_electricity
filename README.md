@@ -10,8 +10,7 @@
 
 ## Project Description
 
-
-## Background
+## Project Background
 
 Global electricity access is a major indicator of economic development, public health, and overall quality of life. Yet many regions still experience unreliable or limited access, especially rural and historically marginalized communities. These disparities influence everything from education and healthcare to economic opportunities. Understanding where access gaps exist and what factors correlate with them can help policymakers and researchers design more targeted infrastructure interventions.
 
