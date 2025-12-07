@@ -1,7 +1,7 @@
 # Final Project
 
 <!-- EDIT with your badge link -->
-[![Reproducibility Check](https://github.com/espm-157/spatial-python-template/actions/workflows/main.yml/badge.svg)](https://github.com/espm-157/spatial-python-template/actions/workflows/main.yml)
+[![Reproducibility Check](https://github.com/espm-157/final-group-keshwanth-viti-final/actions/workflows/main.yml/badge.svg)](https://github.com/espm-157/spatial-python-template/actions/workflows/main.yml)
 
 ## Team Members
 
@@ -49,4 +49,4 @@ Relevant datasets and background sources include the High Resolution Electricity
 
 ## Statement on AI Use
 
-We used AI in this project to help refine code, resolve syntax issues, and improve the overall simplicity of our code. AI helped simplify repetitive code, suggest more efficient ways to load and process raster data, and organize functions so the analysis was easier to read and reproduce. It also helped troubleshoot plotting syntax for visualizations such as spatial tile maps, density plots, and cluster scatterplots. All analytical choices, including data selection, parameter settings, interpretation of results, and the overall structure of this project, were made by us. AI did not generate or alter any data, run analyses, or draw conclusions. Its role was limited to helping clean up code, resolve errors, and ensure that our visualizations were constructed correctly.
+We used AI, such as Gemini, ChatGPT, and built-in Jupyter models, in this project to help refine code, resolve syntax issues, and improve the overall simplicity of our code. AI helped simplify repetitive code, suggest more efficient ways to load and process raster data, and organize functions so the analysis was easier to read and reproduce. It also helped troubleshoot plotting syntax for visualizations such as spatial tile maps, density plots, and cluster scatterplots. All analytical choices, including data selection, parameter settings, interpretation of results, and the overall structure of this project, were made by us. AI did not generate or alter any data, run analyses, or draw conclusions. Its role was limited to helping clean up code, resolve errors, and ensure that our visualizations were constructed correctly.
