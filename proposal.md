@@ -29,8 +29,8 @@ We will access the data using the pystac_client, planetary_computer, and rasteri
 1. How do spatial disparities in electricity access and reliability differ across world regions (e.g., Sub-Saharan Africa vs. South Asia)?
 We will quantify regional inequality using summary statistics and visualize differences through maps and data visualizations.
 
-2. To what extent does nighttime lights intensity correlate with electricity reliability, and can nighttime lights serve as a proxy for economic activity in areas with low grid reliability?
+2. To what extent does nighttime lights intensity correlate with electricity reliability?
 We will compute correlations and run basic regression-style analyses to explore the relationship between nighttime lights intensity and grid reliability.
 
-3. Are there patterns of environmental injustice in electricity access and reliability, particularly in historically marginalized or low-income regions?
-Using spatial clustering, such as K-means, on the HREA dataset, we will identify clusters of low access and reliability and assess which populations are most affected using built-in population coverage layers. This approach allows us to explore infrastructure-related inequities.
+3. Are there patterns of environmental injustice in electricity access and reliability, particularly in historically marginalized or low-access regions?
+Using spatial clustering (e.g., K-means) on the HREA dataset, we will identify clusters of low access and low reliability, and map them to geographic coordinates to examine which areas and populations are most affected. This approach allows us to explore infrastructure-related inequities.

@@ -1,4 +1,13 @@
 pandas
+numpy
+matplotlib
 seaborn
+plotnine
+rasterio
+rioxarray
+statsmodels
+scikit-learn
 ibis-framework[duckdb]
+pystac-client
+planetary-computer
 nbval
