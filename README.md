@@ -8,14 +8,12 @@
 🦸 Keshwanth Puligulla
 🦹 Viti Eachambadi
 
-## Project Description
 
 ## Project Background
 
 Global electricity access is a major indicator of economic development, public health, and overall quality of life. Yet many regions still experience unreliable or limited access, especially rural and historically marginalized communities. These disparities influence everything from education and healthcare to economic opportunities. Understanding where access gaps exist and what factors correlate with them can help policymakers and researchers design more targeted infrastructure interventions.
 
 Satellite-based datasets like the High Resolution Electricity Access (HREA) dataset make it possible to study electricity access at a fine spatial scale across many countries. By using nighttime lights as a proxy for electrification and pairing it with metrics of access, reliability, and usage, we can explore both geographic patterns and broader socioeconomic trends. This context drove our project’s specific focus on regional inequality, economic correlations, and environmental justice.
-
 
 ## Methods
 
@@ -31,7 +29,7 @@ The relationship between nighttime lights and reliability in Kenya is strong and
 
 Clustering analysis reveals four distinct groups of settlements based on access and reliability. The “Low Access, Low Reliability” cluster appears in dispersed pockets outside major cities, highlighting areas likely to face structural disadvantages. In contrast, the “High Access, High Reliability” cluster aligns with urban regions that benefit from stronger infrastructure investment. Mapping these clusters makes the spatial separation clear and demonstrates that weaker electrification disproportionately affects certain geographic and socioeconomic communities.
 
-## Discussion
+## Discussion & Connection to Environmental Justice
 
 The results highlight substantial geographic and socioeconomic disparities in electricity access at both national and regional scales. Kenya’s patchwork of high and low lightscore areas shows how infrastructure investment remains unevenly distributed, particularly between urban cores and rural or historically marginalized communities. In contrast, Bangladesh’s more uniform illumination pattern reflects stronger nationwide electrification efforts, which is consistent with South Asia’s overall higher median lightscores and lower inequality. These visual and statistical differences emphasize that regional development trajectories play a central role in shaping energy access outcomes.
 
